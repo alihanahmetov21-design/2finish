@@ -1,0 +1,70 @@
+.colored-heading {
+    color: blue;
+}
+
+#centered {
+    text-align: center;
+    color: green;
+}
+
+.large {
+    font-size: 22px;
+}
+
+.normal {
+    font-size: 16px;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* ===== Задание 2: фон ===== */
+
+.bg-color-box {
+    background-color: #ffe0b2;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.bg-image-box {
+    background-image: url("https://via.placeholder.com/600x200");
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    color: yellowgreen;
+    margin: 10px 0;
+}
+
+/* ===== Задание 3: отступы и рамки ===== */
+
+.box {
+    background: #e3f2fd;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #64b5f6;
+}
+
+.special {
+    margin-left: 30px;
+}
+
+/* ===== Задание 4: размеры и overflow ===== */
+
+.fixed-box {
+    width: 300px;
+    height: 120px;
+    border: 1px solid #999;
+    overflow: auto;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.hidden-box {
+    width: 300px;
+    height: 80px;
+    border: 1px dashed #777;
+    overflow: hidden;
+    padding: 10px;
+    margin-top: 10px;
+}
